@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.usuario.usuarioservice.services.Impl.UsuarioServiceImplTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-01-27T19:53:54.263Z" hostname="scl-lmc-s00157.local" time="0.048">
+  <properties/>
+  <testcase name="testGetUserByEmail()" classname="com.usuario.usuarioservice.services.Impl.UsuarioServiceImplTest" time="0.042"/>
+  <testcase name="testGetAllUsers()" classname="com.usuario.usuarioservice.services.Impl.UsuarioServiceImplTest" time="0.001"/>
+  <testcase name="testGetLastUser()" classname="com.usuario.usuarioservice.services.Impl.UsuarioServiceImplTest" time="0.001"/>
+  <testcase name="testCreateUser()" classname="com.usuario.usuarioservice.services.Impl.UsuarioServiceImplTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,5 @@
+[engine:junit-jupiter]/[class:com.usuario.usuarioservice.UsuarioServiceApplicationTests]/[method:contextLoads()]
+[engine:junit-jupiter]/[class:com.usuario.usuarioservice.services.Impl.UsuarioServiceImplTest]/[method:testGetUserByEmail()]
+[engine:junit-jupiter]/[class:com.usuario.usuarioservice.services.Impl.UsuarioServiceImplTest]/[method:testGetAllUsers()]
+[engine:junit-jupiter]/[class:com.usuario.usuarioservice.services.Impl.UsuarioServiceImplTest]/[method:testGetLastUser()]
+[engine:junit-jupiter]/[class:com.usuario.usuarioservice.services.Impl.UsuarioServiceImplTest]/[method:testCreateUser()]
